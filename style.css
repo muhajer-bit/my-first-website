@@ -1,0 +1,22 @@
+body{
+    background-color: darkslategray
+}
+h4{
+    font-style: italic 
+}
+#p1{
+    background-color: aqua
+}
+ol{
+    font-style: italic; font-size: large; font-family: 
+        Verdana, Geneva, Tahoma, sans-serif; border: double
+}
+p{
+    font-style: normal; font-size: calc(22)
+}
+#p3{
+    background-color: aqua
+}
+#p1{
+    background-color: aquamarine
+}
